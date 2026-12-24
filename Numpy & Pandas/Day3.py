@@ -8,7 +8,7 @@ import pandas as pd
 
 # a=pd.Series([1,2,3,4,5])
 # print(a)
-
+ 
 data={'Name':['syed','Raj','max'],
       'Age':[25,20,33],
       'sex':['Male','Female','Male']}
